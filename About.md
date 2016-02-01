@@ -1,7 +1,13 @@
+> See the exercises: http://gruximillian.github.io/
+
 # What technologies are used?
 
-* The main focus in these exercises was usage of JavaScript programming language.
-* Of course, for its usage in the web browser the HTML and CSS are also neeeded.
-* For manipulating the DOM tree and some visual effects, the jQuery JavaScript library is used
+* **JavaScript** programming language was the main focus in these exercises,
+* **HTML** and **CSS** for displaying in the browser,
+* **jQuery** JavaScript library is used for manipulating the DOM tree and some visual effects.
 
 [Wiki Home](Home)
+
+That's it, cheers!
+
+![Cheers](Rakice_thumb.jpg)
