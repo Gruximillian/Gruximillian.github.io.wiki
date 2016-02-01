@@ -1,3 +1,5 @@
+> See the exercises: http://gruximillian.github.io/
+
 # Welcome to the Gruximillian.github.io wiki!
 This repository contains my solutions to the exercises given in the precourse practice for Modern Developer courses.
 
